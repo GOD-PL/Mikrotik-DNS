@@ -17,11 +17,15 @@
 :do { /ip firewall address-list add list=dns address=3.33.242.199 comment="gh: dns.lobbygod.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=3.34.32.82 comment="gh: kr-sel.doh.sb" } on-error={}
 :do { /ip firewall address-list add list=dns address=3.75.122.89 comment="gh: yovbak.com" } on-error={}
+:do { /ip firewall address-list add list=dns address=3.169.173.32 comment="gh: ricko.is" } on-error={}
+:do { /ip firewall address-list add list=dns address=3.169.173.94 comment="gh: ricko.is" } on-error={}
+:do { /ip firewall address-list add list=dns address=3.169.173.96 comment="gh: ricko.is" } on-error={}
+:do { /ip firewall address-list add list=dns address=3.169.173.98 comment="gh: ricko.is" } on-error={}
 :do { /ip firewall address-list add list=dns address=3.208.216.184 comment="gh: dns.api.test.globuscs.info" } on-error={}
 :do { /ip firewall address-list add list=dns address=3.213.82.6 comment="gh: dns.api.test.globuscs.info" } on-error={}
 :do { /ip firewall address-list add list=dns address=3.213.253.185 comment="gh: dns8.org" } on-error={}
-:do { /ip firewall address-list add list=dns address=3.214.193.53 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=3.219.186.205 comment="gh: dns.watch" } on-error={}
+:do { /ip firewall address-list add list=dns address=3.227.205.49 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=4.150.168.57 comment="gh: dns.safesurfer.co.nz" } on-error={}
 :do { /ip firewall address-list add list=dns address=5.2.72.7 comment="gh: dns.skrep.eu" } on-error={}
 :do { /ip firewall address-list add list=dns address=5.2.75.75 comment="gh: doh.nl.ahadns.net, dot.nl.ahadns.net" } on-error={}
@@ -56,7 +60,6 @@
 :do { /ip firewall address-list add list=dns address=13.89.120.251 comment="gh: dohtrial.att.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=13.205.104.79 comment="gh: pihole.aws.ketan.dev" } on-error={}
 :do { /ip firewall address-list add list=dns address=13.211.90.38 comment="gh: adb.timnichollsphotography.com" } on-error={}
-:do { /ip firewall address-list add list=dns address=13.217.177.232 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=13.223.25.84 comment="gh: dns.scapetical.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=15.197.238.60 comment="gh: dns.lobbygod.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=15.204.209.29 comment="gh: dns.freyja.pw" } on-error={}
@@ -160,14 +163,15 @@
 :do { /ip firewall address-list add list=dns address=17.253.86.163 comment="gh: doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=17.253.86.165 comment="gh: doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=18.136.178.243 comment="gh: dns.syaifullah.com" } on-error={}
-:do { /ip firewall address-list add list=dns address=18.173.121.4 comment="gh: dns.api.rackspacecloud.com" } on-error={}
-:do { /ip firewall address-list add list=dns address=18.173.121.25 comment="gh: dns.api.rackspacecloud.com" } on-error={}
-:do { /ip firewall address-list add list=dns address=18.173.121.35 comment="gh: dns.api.rackspacecloud.com" } on-error={}
-:do { /ip firewall address-list add list=dns address=18.173.121.87 comment="gh: dns.api.rackspacecloud.com" } on-error={}
+:do { /ip firewall address-list add list=dns address=18.172.170.6 comment="gh: dns.api.rackspacecloud.com" } on-error={}
+:do { /ip firewall address-list add list=dns address=18.172.170.31 comment="gh: dns.api.rackspacecloud.com" } on-error={}
+:do { /ip firewall address-list add list=dns address=18.172.170.35 comment="gh: dns.api.rackspacecloud.com" } on-error={}
+:do { /ip firewall address-list add list=dns address=18.172.170.78 comment="gh: dns.api.rackspacecloud.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=18.200.70.220 comment="gh: dns.bitservices.io" } on-error={}
 :do { /ip firewall address-list add list=dns address=18.202.82.211 comment="gh: doh.kidzonet.io" } on-error={}
 :do { /ip firewall address-list add list=dns address=18.204.235.85 comment="gh: dns.api.preview.globus.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=18.213.128.6 comment="gh: dns.api.preview.globus.org" } on-error={}
+:do { /ip firewall address-list add list=dns address=18.214.60.201 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=18.232.199.178 comment="gh: dns.api.sandbox.globuscs.info" } on-error={}
 :do { /ip firewall address-list add list=dns address=18.252.156.1 comment="gh: dns.dev-umbrellagov.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=18.254.96.167 comment="gh: dns.dev-umbrellagov.com" } on-error={}
@@ -199,8 +203,6 @@
 :do { /ip firewall address-list add list=dns address=31.97.249.178 comment="gh: dns.redhosting.com.ar" } on-error={}
 :do { /ip firewall address-list add list=dns address=31.130.200.100 comment="gh: doh.datahata.by" } on-error={}
 :do { /ip firewall address-list add list=dns address=31.202.133.115 comment="gh: dns.ha-dvin.pp.ua" } on-error={}
-:do { /ip firewall address-list add list=dns address=32.192.116.179 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
-:do { /ip firewall address-list add list=dns address=32.198.155.187 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=32.200.5.254 comment="gh: dns.api.integration.globuscs.info" } on-error={}
 :do { /ip firewall address-list add list=dns address=32.200.201.175 comment="gh: dns.watch" } on-error={}
 :do { /ip firewall address-list add list=dns address=34.54.225.106 comment="gh: dns4me.net" } on-error={}
@@ -209,9 +211,8 @@
 :do { /ip firewall address-list add list=dns address=34.146.42.208 comment="gh: tky-dns.bitdefender.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=34.159.232.134 comment="gh: fra-dns.bitdefender.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=34.171.234.178 comment="gh: dns.akbxr.com" } on-error={}
-:do { /ip firewall address-list add list=dns address=34.195.8.97 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
-:do { /ip firewall address-list add list=dns address=34.202.183.7 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=34.226.54.236 comment="gh: dns.api.globus.org" } on-error={}
+:do { /ip firewall address-list add list=dns address=35.173.156.71 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=35.190.14.201 comment="gh: use-application-dns.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=35.192.98.208 comment="gh: iow-dns.bitdefender.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=35.206.240.111 comment="gh: doh.best" } on-error={}
@@ -258,10 +259,9 @@
 :do { /ip firewall address-list add list=dns address=43.164.136.110 comment="gh: blog.kimiblock.top" } on-error={}
 :do { /ip firewall address-list add list=dns address=43.164.138.85 comment="gh: blog.kimiblock.top" } on-error={}
 :do { /ip firewall address-list add list=dns address=43.166.165.248 comment="gh: us.dns.cooldns.one" } on-error={}
-:do { /ip firewall address-list add list=dns address=43.169.15.124 comment="gh: dns.233py.com, doh.233py.com, edns.233py.com, i.233py.com, ndns.233py.com, sdns.233py.com, wdns.233py.com" } on-error={}
+:do { /ip firewall address-list add list=dns address=43.169.12.124 comment="gh: dns.233py.com, doh.233py.com, edns.233py.com, i.233py.com, ndns.233py.com, sdns.233py.com, wdns.233py.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=43.174.246.33 comment="gh: doh.totoro.pub" } on-error={}
 :do { /ip firewall address-list add list=dns address=43.174.247.33 comment="gh: doh.totoro.pub" } on-error={}
-:do { /ip firewall address-list add list=dns address=43.224.180.137 comment="gh: bne01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=44.206.90.74 comment="gh: dns.api.test.globuscs.info" } on-error={}
 :do { /ip firewall address-list add list=dns address=44.208.83.180 comment="gh: dns.flightspace.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=44.232.93.239 comment="gh: ad.justincounts.com" } on-error={}
@@ -301,7 +301,6 @@
 :do { /ip firewall address-list add list=dns address=45.86.125.58 comment="gh: dns.dnshome.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=45.86.125.59 comment="gh: dns.dnshome.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=45.86.162.110 comment="gh: ams02.dnscry.pt" } on-error={}
-:do { /ip firewall address-list add list=dns address=45.90.59.193 comment="gh: gva01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=45.95.80.221 comment="gh: dns.b33.space" } on-error={}
 :do { /ip firewall address-list add list=dns address=45.123.188.129 comment="gh: hkg03.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=45.125.0.26 comment="gh: hk-hkg.doh.sb" } on-error={}
@@ -322,10 +321,10 @@
 :do { /ip firewall address-list add list=dns address=45.155.37.165 comment="gh: cvt01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=45.249.91.150 comment="gh: jhb01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=46.4.94.249 comment="gh: dns.3wv.de" } on-error={}
-:do { /ip firewall address-list add list=dns address=46.4.112.109 comment="gh: doh.niyawe.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=46.38.231.33 comment="gh: ag.marschi.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=46.38.234.60 comment="gh: dns.murgi.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=46.101.110.57 comment="gh: c.cicitt.ch" } on-error={}
+:do { /ip firewall address-list add list=dns address=46.124.103.240 comment="gh: privatnas.servebeer.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=46.165.221.100 comment="gh: cryptostorm.is" } on-error={}
 :do { /ip firewall address-list add list=dns address=46.165.252.147 comment="gh: dns.smartguard.io" } on-error={}
 :do { /ip firewall address-list add list=dns address=46.224.208.209 comment="gh: dns.decloudus.com" } on-error={}
@@ -344,7 +343,6 @@
 :do { /ip firewall address-list add list=dns address=46.253.255.81 comment="gh: dns.hanmey.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=47.76.127.217 comment="gh: adguard.beliefanx.cn" } on-error={}
 :do { /ip firewall address-list add list=dns address=47.91.170.222 comment="gh: adguard.beliefanx.cn" } on-error={}
-:do { /ip firewall address-list add list=dns address=47.100.30.152 comment="gh: dns.23-4.cn" } on-error={}
 :do { /ip firewall address-list add list=dns address=47.100.62.161 comment="gh: agh.xinfeng16m.top" } on-error={}
 :do { /ip firewall address-list add list=dns address=47.107.121.125 comment="gh: dns.ikataruto.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=47.243.233.55 comment="gh: sunnygyl.com" } on-error={}
@@ -392,10 +390,10 @@
 :do { /ip firewall address-list add list=dns address=52.44.95.120 comment="gh: dns.api.integration.globuscs.info" } on-error={}
 :do { /ip firewall address-list add list=dns address=52.63.91.105 comment="gh: au02.dns4me.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=52.80.248.44 comment="gh: doh.onedns.net" } on-error={}
-:do { /ip firewall address-list add list=dns address=52.85.151.25 comment="gh: ricko.is" } on-error={}
-:do { /ip firewall address-list add list=dns address=52.85.151.39 comment="gh: ricko.is" } on-error={}
-:do { /ip firewall address-list add list=dns address=52.85.151.52 comment="gh: ricko.is" } on-error={}
-:do { /ip firewall address-list add list=dns address=52.85.151.88 comment="gh: ricko.is" } on-error={}
+:do { /ip firewall address-list add list=dns address=52.84.158.2 comment="gh: eth.link" } on-error={}
+:do { /ip firewall address-list add list=dns address=52.84.158.7 comment="gh: eth.link" } on-error={}
+:do { /ip firewall address-list add list=dns address=52.84.158.86 comment="gh: eth.link" } on-error={}
+:do { /ip firewall address-list add list=dns address=52.84.158.118 comment="gh: eth.link" } on-error={}
 :do { /ip firewall address-list add list=dns address=52.154.75.179 comment="gh: dns.sarilouis.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=52.199.8.149 comment="gh: dns.nodoa.me" } on-error={}
 :do { /ip firewall address-list add list=dns address=52.246.182.50 comment="gh: dnslow.me" } on-error={}
@@ -407,6 +405,7 @@
 :do { /ip firewall address-list add list=dns address=54.77.124.213 comment="gh: ie01.dns4me.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=54.79.3.18 comment="gh: au01.dns4me.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=54.84.240.235 comment="gh: dns.flightspace.net" } on-error={}
+:do { /ip firewall address-list add list=dns address=54.89.93.108 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=54.90.232.69 comment="gh: doth.huque.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=54.146.8.158 comment="gh: dns.api.staging.globuscs.info" } on-error={}
 :do { /ip firewall address-list add list=dns address=54.152.205.66 comment="gh: dns.api.sandbox.globuscs.info" } on-error={}
@@ -433,7 +432,6 @@
 :do { /ip firewall address-list add list=dns address=62.210.6.110 comment="gh: dns.maybe.icu" } on-error={}
 :do { /ip firewall address-list add list=dns address=62.210.125.225 comment="gh: dns.k3nny.fr" } on-error={}
 :do { /ip firewall address-list add list=dns address=63.32.212.172 comment="gh: dns.bitservices.io" } on-error={}
-:do { /ip firewall address-list add list=dns address=63.133.223.138 comment="gh: tsm01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=64.78.200.1 comment="gh: doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=64.78.201.1 comment="gh: doh.dns.apple.com, doh.dns.apple.com.v.aaplimg.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=64.110.86.188 comment="gh: dns.haka.se" } on-error={}
@@ -443,7 +441,7 @@
 :do { /ip firewall address-list add list=dns address=65.20.80.92 comment="gh: dns.iamanuragh.in" } on-error={}
 :do { /ip firewall address-list add list=dns address=65.21.252.201 comment="gh: tuu01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=65.21.253.73 comment="gh: fi-hel-w-f-2.nashkan.net" } on-error={}
-:do { /ip firewall address-list add list=dns address=66.33.60.193 comment="gh: arashi.net.eu.org" } on-error={}
+:do { /ip firewall address-list add list=dns address=66.33.60.66 comment="gh: arashi.net.eu.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=66.55.159.186 comment="gh: dnswebvsn.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=66.63.177.126 comment="gh: dns.stevenz.net, doh.sz-dns.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=66.92.214.119 comment="gh: b-ii.com" } on-error={}
@@ -469,7 +467,7 @@
 :do { /ip firewall address-list add list=dns address=75.119.137.239 comment="gh: dns.christian.moe, dns.imchristian.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=76.76.2.11 comment="gh: family.freedns.controld.com, freedns.controld.com, p0.freedns.controld.com, p1.freedns.controld.com, p2.freedns.controld.com, p3.freedns.controld.com, uncensored.freedns.controld.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=76.76.2.22 comment="gh: dns.controld.com" } on-error={}
-:do { /ip firewall address-list add list=dns address=76.76.21.61 comment="gh: arashi.net.eu.org" } on-error={}
+:do { /ip firewall address-list add list=dns address=76.76.21.98 comment="gh: arashi.net.eu.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=77.24.198.209 comment="gh: 3dns.eu" } on-error={}
 :do { /ip firewall address-list add list=dns address=77.68.29.63 comment="gh: ahoj.email" } on-error={}
 :do { /ip firewall address-list add list=dns address=77.68.50.239 comment="gh: dns.connect.fail" } on-error={}
@@ -486,7 +484,6 @@
 :do { /ip firewall address-list add list=dns address=78.47.71.194 comment="gh: blank.dnsforge.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=78.47.163.141 comment="gh: adfree.usableprivacy.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=78.94.217.198 comment="gh: dns.b72.com" } on-error={}
-:do { /ip firewall address-list add list=dns address=78.132.17.233 comment="gh: privatnas.servebeer.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=78.142.193.50 comment="gh: nl-ams.doh.sb, ru-mow.doh.sb" } on-error={}
 :do { /ip firewall address-list add list=dns address=78.142.193.51 comment="gh: nl-ams.doh.sb, ru-mow.doh.sb" } on-error={}
 :do { /ip firewall address-list add list=dns address=78.142.193.52 comment="gh: nl-ams.doh.sb, ru-mow.doh.sb" } on-error={}
@@ -495,7 +492,7 @@
 :do { /ip firewall address-list add list=dns address=78.194.186.17 comment="gh: dns.sellan.fr" } on-error={}
 :do { /ip firewall address-list add list=dns address=79.110.170.43 comment="gh: us1.dns.lavate.ch" } on-error={}
 :do { /ip firewall address-list add list=dns address=79.124.7.43 comment="gh: sof01.dnscry.pt" } on-error={}
-:do { /ip firewall address-list add list=dns address=79.127.221.146 comment="gh: doh1.b-cdn.net" } on-error={}
+:do { /ip firewall address-list add list=dns address=79.127.221.146 comment="gh: doh1.b-cdn.net, doh2.b-cdn.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=79.143.240.5 comment="gh: res-acst1.absolight.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=79.143.240.6 comment="gh: res-acst2.absolight.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=79.143.240.7 comment="gh: res-acst3.absolight.net" } on-error={}
@@ -532,8 +529,6 @@
 :do { /ip firewall address-list add list=dns address=82.66.247.174 comment="gh: dns.maitrekuc.fr" } on-error={}
 :do { /ip firewall address-list add list=dns address=82.67.221.217 comment="gh: dns.mestdag.fr" } on-error={}
 :do { /ip firewall address-list add list=dns address=82.115.4.186 comment="gh: ric.openbld.net" } on-error={}
-:do { /ip firewall address-list add list=dns address=82.118.16.121 comment="gh: mil01.dnscry.pt" } on-error={}
-:do { /ip firewall address-list add list=dns address=82.118.21.189 comment="gh: gdn01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=82.149.226.45 comment="gh: doh.funil.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=82.152.8.101 comment="gh: opennic2.i2pd.xyz" } on-error={}
 :do { /ip firewall address-list add list=dns address=82.156.200.92 comment="gh: www.c-dns.com" } on-error={}
@@ -541,7 +536,7 @@
 :do { /ip firewall address-list add list=dns address=82.180.147.144 comment="gh: ada.openbld.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=82.221.134.26 comment="gh: skydragoness.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=83.5.110.139 comment="gh: adguard.piekacz.pl" } on-error={}
-:do { /ip firewall address-list add list=dns address=83.32.185.111 comment="gh: dns.molinero.dev" } on-error={}
+:do { /ip firewall address-list add list=dns address=83.33.146.73 comment="gh: dns.molinero.dev" } on-error={}
 :do { /ip firewall address-list add list=dns address=83.97.77.150 comment="gh: ada.openbld.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=83.110.6.204 comment="gh: inpssh.online, www.inpssh.online" } on-error={}
 :do { /ip firewall address-list add list=dns address=83.138.55.186 comment="gh: vie01.dnscry.pt" } on-error={}
@@ -551,10 +546,8 @@
 :do { /ip firewall address-list add list=dns address=84.33.12.158 comment="gh: tyo01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=84.104.237.102 comment="gh: dns.melvin2204.nl" } on-error={}
 :do { /ip firewall address-list add list=dns address=84.183.57.251 comment="gh: echoe1yidzu4ioo5.myfritz.net" } on-error={}
-:do { /ip firewall address-list add list=dns address=84.191.51.2 comment="gh: dns.reitmeier.me" } on-error={}
-:do { /ip firewall address-list add list=dns address=85.90.197.7 comment="gh: skg01.dnscry.pt" } on-error={}
-:do { /ip firewall address-list add list=dns address=85.195.238.98 comment="gh: dns.momou.ch" } on-error={}
-:do { /ip firewall address-list add list=dns address=85.195.238.106 comment="gh: dns.momou.ch" } on-error={}
+:do { /ip firewall address-list add list=dns address=85.195.238.28 comment="gh: dns.momou.ch" } on-error={}
+:do { /ip firewall address-list add list=dns address=85.195.238.67 comment="gh: dns.momou.ch" } on-error={}
 :do { /ip firewall address-list add list=dns address=85.214.236.96 comment="gh: dns.colorfreedom.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=85.215.156.33 comment="gh: dns.schlagheck.berlin" } on-error={}
 :do { /ip firewall address-list add list=dns address=85.215.167.100 comment="gh: pihole3.hoerli.net" } on-error={}
@@ -631,6 +624,7 @@
 :do { /ip firewall address-list add list=dns address=93.95.115.21 comment="gh: eyg01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=93.183.106.222 comment="gh: mow01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=93.190.126.69 comment="gh: doh.immerda.ch" } on-error={}
+:do { /ip firewall address-list add list=dns address=93.231.27.221 comment="gh: dns.reitmeier.me" } on-error={}
 :do { /ip firewall address-list add list=dns address=94.16.111.86 comment="gh: dns.immanuelschaffer.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=94.16.116.146 comment="gh: dns.scarx.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=94.16.117.107 comment="gh: ns2.4netguides.org" } on-error={}
@@ -666,8 +660,10 @@
 :do { /ip firewall address-list add list=dns address=95.229.168.3 comment="gh: dns.home.daniil.it" } on-error={}
 :do { /ip firewall address-list add list=dns address=96.9.228.27 comment="gh: hkg01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=96.44.178.68 comment="gh: dns.foxyfy.net" } on-error={}
-:do { /ip firewall address-list add list=dns address=96.106.7.234 comment="gh: doh.xfinity.com, doh2.gslb2.xfinity.com" } on-error={}
+:do { /ip firewall address-list add list=dns address=96.106.7.232 comment="gh: doh2.gslb2.xfinity.com" } on-error={}
+:do { /ip firewall address-list add list=dns address=96.106.7.234 comment="gh: doh.xfinity.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=96.113.151.145 comment="gh: dot.xfinity.com" } on-error={}
+:do { /ip firewall address-list add list=dns address=98.94.237.206 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=98.94.251.33 comment="gh: dns.api.globus.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=99.79.182.170 comment="gh: ca01.dns4me.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=99.80.192.194 comment="gh: doh.kidzonet.io" } on-error={}
@@ -681,7 +677,7 @@
 :do { /ip firewall address-list add list=dns address=101.198.192.33 comment="gh: doh.360.cn, dot.360.cn" } on-error={}
 :do { /ip firewall address-list add list=dns address=101.198.193.29 comment="gh: doh.360.cn, dot.360.cn" } on-error={}
 :do { /ip firewall address-list add list=dns address=101.236.69.43 comment="gh: httpdns.meituan.com" } on-error={}
-:do { /ip firewall address-list add list=dns address=102.113.140.228 comment="gh: dns.yameenassotally.com" } on-error={}
+:do { /ip firewall address-list add list=dns address=102.113.93.165 comment="gh: dns.yameenassotally.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=102.202.192.108 comment="gh: dns.oliviertv.co.za" } on-error={}
 :do { /ip firewall address-list add list=dns address=102.216.79.237 comment="gh: cpt01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=103.1.223.110 comment="gh: agh-yz.russel053.com" } on-error={}
@@ -878,10 +874,6 @@
 :do { /ip firewall address-list add list=dns address=107.182.173.83 comment="gh: ogd01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=108.61.82.9 comment="gh: adguard1.jsanagustin.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=108.61.208.139 comment="gh: nsec.arnor.org" } on-error={}
-:do { /ip firewall address-list add list=dns address=108.139.10.6 comment="gh: eth.link" } on-error={}
-:do { /ip firewall address-list add list=dns address=108.139.10.28 comment="gh: eth.link" } on-error={}
-:do { /ip firewall address-list add list=dns address=108.139.10.41 comment="gh: eth.link" } on-error={}
-:do { /ip firewall address-list add list=dns address=108.139.10.112 comment="gh: eth.link" } on-error={}
 :do { /ip firewall address-list add list=dns address=108.175.15.215 comment="gh: dns.keviland.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=109.70.74.38 comment="gh: dns.dynx.pro" } on-error={}
 :do { /ip firewall address-list add list=dns address=109.70.74.68 comment="gh: dns.dynx.pro" } on-error={}
@@ -892,8 +884,8 @@
 :do { /ip firewall address-list add list=dns address=109.230.224.150 comment="gh: doh.defaultroutes.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=109.236.119.2 comment="gh: dns.levonet.sk" } on-error={}
 :do { /ip firewall address-list add list=dns address=109.236.120.2 comment="gh: dns.levonet.sk" } on-error={}
-:do { /ip firewall address-list add list=dns address=109.250.197.247 comment="gh: adguard.bitteeinbyte.de" } on-error={}
-:do { /ip firewall address-list add list=dns address=109.250.205.64 comment="gh: area51.mywire.org" } on-error={}
+:do { /ip firewall address-list add list=dns address=109.250.197.252 comment="gh: adguard.bitteeinbyte.de" } on-error={}
+:do { /ip firewall address-list add list=dns address=109.250.205.33 comment="gh: area51.mywire.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=111.20.254.35 comment="gh: opencdn.jomodns.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=111.170.19.184 comment="gh: doh.18bit.cn" } on-error={}
 :do { /ip firewall address-list add list=dns address=111.170.175.212 comment="gh: doh.18bit.cn" } on-error={}
@@ -1048,12 +1040,11 @@
 :do { /ip firewall address-list add list=dns address=147.78.178.172 comment="gh: de-fra.doh.sb" } on-error={}
 :do { /ip firewall address-list add list=dns address=147.78.178.173 comment="gh: de-fra.doh.sb" } on-error={}
 :do { /ip firewall address-list add list=dns address=147.78.178.174 comment="gh: de-fra.doh.sb" } on-error={}
-:do { /ip firewall address-list add list=dns address=147.79.120.22 comment="gh: blockerads.multimediaconcept.fr" } on-error={}
+:do { /ip firewall address-list add list=dns address=147.79.120.202 comment="gh: blockerads.multimediaconcept.fr" } on-error={}
 :do { /ip firewall address-list add list=dns address=147.162.22.1 comment="gh: galileo.math.unipd.it" } on-error={}
 :do { /ip firewall address-list add list=dns address=147.189.136.104 comment="gh: yul01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=147.189.136.183 comment="gh: ymq01.dnscry.pt" } on-error={}
-:do { /ip firewall address-list add list=dns address=147.189.140.136 comment="gh: fnt01.dnscry.pt" } on-error={}
-:do { /ip firewall address-list add list=dns address=148.135.128.108 comment="gh: blockerads.multimediaconcept.fr" } on-error={}
+:do { /ip firewall address-list add list=dns address=148.135.128.235 comment="gh: blockerads.multimediaconcept.fr" } on-error={}
 :do { /ip firewall address-list add list=dns address=149.28.101.119 comment="gh: pluton.plan9-dns.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=149.28.121.105 comment="gh: cleanbrowsing.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=149.28.144.189 comment="gh: dns.mikrotikrumahan.my.id" } on-error={}
@@ -1081,7 +1072,6 @@
 :do { /ip firewall address-list add list=dns address=151.80.145.143 comment="gh: dns.sstomp.nl" } on-error={}
 :do { /ip firewall address-list add list=dns address=151.115.80.165 comment="gh: ledns.eu" } on-error={}
 :do { /ip firewall address-list add list=dns address=151.145.200.30 comment="gh: dns.momou.ch" } on-error={}
-:do { /ip firewall address-list add list=dns address=151.243.222.94 comment="gh: jkt01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=151.245.106.181 comment="gh: sel02.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=152.53.15.127 comment="gh: jabber-germany.de, www.jabber-germany.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=152.53.119.76 comment="gh: masters-of-cloud.de, www.masters-of-cloud.de" } on-error={}
@@ -1109,11 +1099,12 @@
 :do { /ip firewall address-list add list=dns address=155.248.176.107 comment="gh: jp2.ooroot.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=155.248.185.73 comment="gh: ad.huyct.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=155.248.240.173 comment="gh: agh.dshubham.xyz" } on-error={}
-:do { /ip firewall address-list add list=dns address=156.244.187.177 comment="gh: dns.guardmydns.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=156.245.33.114 comment="gh: dns.tracker.ink" } on-error={}
 :do { /ip firewall address-list add list=dns address=156.245.34.145 comment="gh: dns.foximao.cn" } on-error={}
 :do { /ip firewall address-list add list=dns address=157.20.27.79 comment="gh: bom02.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=157.20.105.115 comment="gh: sin03.dnscry.pt" } on-error={}
+:do { /ip firewall address-list add list=dns address=157.90.33.73 comment="gh: droyd.top" } on-error={}
+:do { /ip firewall address-list add list=dns address=157.90.33.74 comment="gh: droyd.top" } on-error={}
 :do { /ip firewall address-list add list=dns address=157.90.124.62 comment="gh: dns.brahma.world" } on-error={}
 :do { /ip firewall address-list add list=dns address=157.131.42.41 comment="gh: resolver4.dns.openinternet.io" } on-error={}
 :do { /ip firewall address-list add list=dns address=157.151.179.228 comment="gh: dns.listo.click" } on-error={}
@@ -1140,7 +1131,9 @@
 :do { /ip firewall address-list add list=dns address=160.119.234.156 comment="gh: jnb02.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=160.119.253.209 comment="gh: sa01.dns4me.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=160.191.182.216 comment="gh: blr01.dnscry.pt" } on-error={}
+:do { /ip firewall address-list add list=dns address=160.202.238.204 comment="gh: dns.23-4.cn" } on-error={}
 :do { /ip firewall address-list add list=dns address=160.250.95.28 comment="gh: dns.hakim.one" } on-error={}
+:do { /ip firewall address-list add list=dns address=160.251.64.80 comment="gh: atris.cyou, deep-henchman-excuse.cfd, lesuo.top, myatris.sbs, xholgm.top" } on-error={}
 :do { /ip firewall address-list add list=dns address=161.35.136.3 comment="gh: doh-primary-pool.goodbyegambling.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=161.118.145.178 comment="gh: adguard.haneulo.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=161.129.34.134 comment="gh: 5g.o0o.re" } on-error={}
@@ -1182,6 +1175,7 @@
 :do { /ip firewall address-list add list=dns address=167.99.150.134 comment="gh: dns.vinnyp.xyz" } on-error={}
 :do { /ip firewall address-list add list=dns address=167.179.78.123 comment="gh: dns.fullaccesstointernet.jp.eu.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=167.235.31.95 comment="gh: dns.technologycage.com" } on-error={}
+:do { /ip firewall address-list add list=dns address=167.235.50.40 comment="gh: dns.cloudfiction.eu" } on-error={}
 :do { /ip firewall address-list add list=dns address=167.235.236.107 comment="gh: dns-doh-no-safe-search.dnsforfamily.com, dns-doh.dnsforfamily.com, dns-dot.dnsforfamily.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=167.253.158.187 comment="gh: doh.rezhajul.io" } on-error={}
 :do { /ip firewall address-list add list=dns address=168.75.105.49 comment="gh: dns.renardyre.com" } on-error={}
@@ -1338,22 +1332,20 @@
 :do { /ip firewall address-list add list=dns address=174.68.248.77 comment="gh: dohdot.coxlab.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=174.138.29.175 comment="gh: doh.tiar.app, dot.tiar.app" } on-error={}
 :do { /ip firewall address-list add list=dns address=175.24.154.66 comment="gh: dns.rubyfish.cn, ea-dns.rubyfish.cn, uw-dns.rubyfish.cn" } on-error={}
-:do { /ip firewall address-list add list=dns address=175.45.182.179 comment="gh: adl01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=176.9.7.46 comment="gh: de.dns.privex.io" } on-error={}
 :do { /ip firewall address-list add list=dns address=176.9.25.158 comment="gh: dns.svoi.dev" } on-error={}
 :do { /ip firewall address-list add list=dns address=176.9.242.147 comment="gh: dns.ourvau.lt, dns.redvau.lt, dns.vault81.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=176.10.125.47 comment="gh: nsec.arnor.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=176.99.152.241 comment="gh: dns.ronc.ru" } on-error={}
-:do { /ip firewall address-list add list=dns address=176.111.219.126 comment="gh: ped01.dnscry.pt" } on-error={}
-:do { /ip firewall address-list add list=dns address=176.111.223.167 comment="gh: sjc01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=176.123.10.105 comment="gh: kiv01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=176.123.163.193 comment="gh: dns.petqa.ru" } on-error={}
-:do { /ip firewall address-list add list=dns address=176.167.106.0 comment="gh: dns.chadeyron.fr" } on-error={}
+:do { /ip firewall address-list add list=dns address=176.167.178.145 comment="gh: dns.chadeyron.fr" } on-error={}
 :do { /ip firewall address-list add list=dns address=177.177.83.64 comment="gh: dns64.dns.yunzheng.space" } on-error={}
 :do { /ip firewall address-list add list=dns address=177.177.83.83 comment="gh: dns.yunzheng.space" } on-error={}
 :do { /ip firewall address-list add list=dns address=177.177.83.84 comment="gh: filter.dns.yunzheng.space" } on-error={}
 :do { /ip firewall address-list add list=dns address=178.20.42.213 comment="gh: vd.i81.ru" } on-error={}
-:do { /ip firewall address-list add list=dns address=178.22.122.100 comment="gh: dns.shecan.ir, free.shecan.ir" } on-error={}
+:do { /ip firewall address-list add list=dns address=178.22.122.100 comment="gh: free.shecan.ir" } on-error={}
+:do { /ip firewall address-list add list=dns address=178.22.122.101 comment="gh: pro.shecan.ir" } on-error={}
 :do { /ip firewall address-list add list=dns address=178.33.118.153 comment="gh: dns-1.wil.cloud, dns-2.wil.cloud" } on-error={}
 :do { /ip firewall address-list add list=dns address=178.105.16.6 comment="gh: doh.42l.fr, doh.lacontrevoie.fr" } on-error={}
 :do { /ip firewall address-list add list=dns address=178.128.225.109 comment="gh: tri-dns.net" } on-error={}
@@ -1375,9 +1367,10 @@
 :do { /ip firewall address-list add list=dns address=178.208.15.171 comment="gh: nsc.torgues.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=178.209.51.242 comment="gh: nsec.arnor.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=178.248.239.174 comment="gh: comss.ru" } on-error={}
-:do { /ip firewall address-list add list=dns address=182.8.193.21 comment="gh: dns.velyn.my.id" } on-error={}
+:do { /ip firewall address-list add list=dns address=182.8.212.222 comment="gh: dns.velyn.my.id" } on-error={}
 :do { /ip firewall address-list add list=dns address=183.171.200.162 comment="gh: punono.duckdns.org" } on-error={}
-:do { /ip firewall address-list add list=dns address=184.194.75.212 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
+:do { /ip firewall address-list add list=dns address=184.192.112.59 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
+:do { /ip firewall address-list add list=dns address=184.193.145.191 comment="gh: httpdns-push.heytapmobile.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.16.60.194 comment="gh: doh.webnmail.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.37.252.146 comment="gh: ee-tll.doh.sb" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.37.252.147 comment="gh: ee-tll.doh.sb" } on-error={}
@@ -1390,7 +1383,7 @@
 :do { /ip firewall address-list add list=dns address=185.44.82.158 comment="gh: dns.dremaxx.de, open.dns.dremaxx.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.47.221.200 comment="gh: dns.kukal.cz" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.49.141.38 comment="gh: getdnsapi.net" } on-error={}
-:do { /ip firewall address-list add list=dns address=185.51.200.1 comment="gh: pro.shecan.ir" } on-error={}
+:do { /ip firewall address-list add list=dns address=185.51.200.2 comment="gh: dns.shecan.ir" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.64.79.5 comment="gh: uk-lon.doh.sb" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.69.161.122 comment="gh: dns.fancyorg.at" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.70.9.10 comment="gh: dns.kuuhaku.moe" } on-error={}
@@ -1403,7 +1396,6 @@
 :do { /ip firewall address-list add list=dns address=185.95.219.171 comment="gh: resolv2.trash.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.95.219.173 comment="gh: resolv3.trash.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.99.133.112 comment="gh: akl01.dnscry.pt" } on-error={}
-:do { /ip firewall address-list add list=dns address=185.106.96.210 comment="gh: sjc02.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.111.159.59 comment="gh: asia.tri-dns.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.111.188.46 comment="gh: dns1.dnscrypt.ca" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.121.169.45 comment="gh: family.dns.dremaxx.com" } on-error={}
@@ -1417,7 +1409,7 @@
 :do { /ip firewall address-list add list=dns address=185.134.196.54 comment="gh: rdns.faelix.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.134.196.55 comment="gh: rdns.faelix.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.150.99.255 comment="gh: doh.ffmuc.net, dot.ffmuc.net" } on-error={}
-:do { /ip firewall address-list add list=dns address=185.150.189.123 comment="gh: solaxy.live" } on-error={}
+:do { /ip firewall address-list add list=dns address=185.150.189.166 comment="gh: solaxy.live" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.156.205.20 comment="gh: dns.neeb.it" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.165.44.164 comment="gh: grr01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.181.61.24 comment="gh: ns4.opennameserver.org" } on-error={}
@@ -1436,6 +1428,7 @@
 :do { /ip firewall address-list add list=dns address=185.228.168.10 comment="gh: adult-filter-dns.cleanbrowsing.org, doh.cleanbrowsing.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.228.168.168 comment="gh: doh.cleanbrowsing.org, family-filter-dns.cleanbrowsing.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.231.100.106 comment="gh: sto02.dnscry.pt" } on-error={}
+:do { /ip firewall address-list add list=dns address=185.231.100.108 comment="gh: dns.anon.no" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.233.200.156 comment="gh: dns.nas-server.ru" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.234.98.39 comment="gh: timmes.nl" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.236.104.254 comment="gh: doh.flashstart.com" } on-error={}
@@ -1447,7 +1440,6 @@
 :do { /ip firewall address-list add list=dns address=185.245.236.4 comment="gh: doh.funtopia.tv" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.250.38.138 comment="gh: kilabit.info" } on-error={}
 :do { /ip firewall address-list add list=dns address=185.250.250.61 comment="gh: dnsbunker.org" } on-error={}
-:do { /ip firewall address-list add list=dns address=186.241.42.45 comment="gh: dns.edgeburnmedia.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=188.22.243.4 comment="gh: cfdjb.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=188.34.161.210 comment="gh: root.hagezi.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=188.34.183.35 comment="gh: doh.luigi.nexific.it" } on-error={}
@@ -1467,7 +1459,6 @@
 :do { /ip firewall address-list add list=dns address=192.64.119.64 comment="gh: mabuktogel.degree" } on-error={}
 :do { /ip firewall address-list add list=dns address=192.64.119.107 comment="gh: mabuktogel.enterprises" } on-error={}
 :do { /ip firewall address-list add list=dns address=192.64.119.252 comment="gh: polisitogel.green" } on-error={}
-:do { /ip firewall address-list add list=dns address=192.71.218.121 comment="gh: haf01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=192.99.125.157 comment="gh: mailer.amlegion.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=192.99.139.168 comment="gh: dns.islandnet.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=192.109.42.41 comment="gh: dns1.in-berlin.de" } on-error={}
@@ -1477,9 +1468,7 @@
 :do { /ip firewall address-list add list=dns address=192.248.190.14 comment="gh: adguard.ruby.ci" } on-error={}
 :do { /ip firewall address-list add list=dns address=193.17.47.1 comment="gh: odvr.nic.cz" } on-error={}
 :do { /ip firewall address-list add list=dns address=193.17.92.42 comment="gh: dns.iamninja.ru" } on-error={}
-:do { /ip firewall address-list add list=dns address=193.24.209.167 comment="gh: dns.cloudfiction.eu" } on-error={}
 :do { /ip firewall address-list add list=dns address=193.30.122.186 comment="gh: dns.hahnjo.de" } on-error={}
-:do { /ip firewall address-list add list=dns address=193.42.246.108 comment="gh: bei01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=193.70.85.11 comment="gh: doh.bortzmeyer.fr" } on-error={}
 :do { /ip firewall address-list add list=dns address=193.112.16.45 comment="gh: dns.b612.me" } on-error={}
 :do { /ip firewall address-list add list=dns address=193.112.107.80 comment="gh: dns.b612.me" } on-error={}
@@ -1505,7 +1494,6 @@
 :do { /ip firewall address-list add list=dns address=194.59.156.9 comment="gh: adguard.bonis.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=194.97.157.22 comment="gh: dns.floriantinney.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=194.100.93.136 comment="gh: lastentarvike.fi" } on-error={}
-:do { /ip firewall address-list add list=dns address=194.135.119.158 comment="gh: tbs01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=194.164.115.3 comment="gh: ada.openbld.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=194.169.169.169 comment="gh: dns.surfsharkdns.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=194.180.189.33 comment="gh: dnsdoh.art" } on-error={}
@@ -1518,13 +1506,11 @@
 :do { /ip firewall address-list add list=dns address=194.242.2.9 comment="gh: all.dns.mullvad.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=195.3.221.162 comment="gh: waw01.dnscry.pt, waw02.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=195.4.132.2 comment="gh: tributh.net" } on-error={}
-:do { /ip firewall address-list add list=dns address=195.35.113.73 comment="gh: dns.anon.no" } on-error={}
 :do { /ip firewall address-list add list=dns address=195.38.160.7 comment="gh: dns.cctld.kg" } on-error={}
 :do { /ip firewall address-list add list=dns address=195.72.60.66 comment="gh: sto01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=195.80.119.99 comment="gh: dns.cert.ee" } on-error={}
 :do { /ip firewall address-list add list=dns address=195.80.119.101 comment="gh: dns.cert.ee" } on-error={}
 :do { /ip firewall address-list add list=dns address=195.114.14.74 comment="gh: syd02.dnscry.pt" } on-error={}
-:do { /ip firewall address-list add list=dns address=195.123.212.200 comment="gh: rix01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=195.123.245.19 comment="gh: prg01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=195.201.21.251 comment="gh: doh.zknt.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=195.201.39.149 comment="gh: dns.kerekes.xyz" } on-error={}
@@ -1548,7 +1534,6 @@
 :do { /ip firewall address-list add list=dns address=202.70.133.124 comment="gh: dns.gnb09.id" } on-error={}
 :do { /ip firewall address-list add list=dns address=202.172.26.36 comment="gh: adg.rueiliu.space, dns.labnekotest.site, dns.zui.lol, doh.armadillodns.net, hydra.plan9-ns1.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=203.29.240.52 comment="gh: dns.slinkyman.net" } on-error={}
-:do { /ip firewall address-list add list=dns address=203.29.240.249 comment="gh: per01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=203.29.241.76 comment="gh: per.adfilter.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=203.106.99.193 comment="gh: dns.surobe.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=203.107.1.97 comment="gh: httpdns-sc.aliyuncs.com" } on-error={}
@@ -1589,7 +1574,6 @@
 :do { /ip firewall address-list add list=dns address=212.60.61.246 comment="gh: doh.quickline.ch, dot.quickline.ch" } on-error={}
 :do { /ip firewall address-list add list=dns address=212.60.63.246 comment="gh: doh.quickline.ch, dot.quickline.ch" } on-error={}
 :do { /ip firewall address-list add list=dns address=212.95.35.26 comment="gh: ada.openbld.net" } on-error={}
-:do { /ip firewall address-list add list=dns address=212.102.46.118 comment="gh: doh2.b-cdn.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=212.132.117.52 comment="gh: dns.peb-schmidt.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=212.185.200.25 comment="gh: dns1.conne.net" } on-error={}
 :do { /ip firewall address-list add list=dns address=212.227.88.232 comment="gh: dns.fehlsprache.de" } on-error={}
@@ -1604,7 +1588,6 @@
 :do { /ip firewall address-list add list=dns address=213.196.191.96 comment="gh: ibksturm.synology.me" } on-error={}
 :do { /ip firewall address-list add list=dns address=213.202.211.221 comment="gh: ns2.opennameserver.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=213.226.127.98 comment="gh: dns.lgprk.com" } on-error={}
-:do { /ip firewall address-list add list=dns address=213.239.221.173 comment="gh: doh.niyawe.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=216.73.159.26 comment="gh: zal01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=216.108.234.48 comment="gh: dns.marasov.id" } on-error={}
 :do { /ip firewall address-list add list=dns address=216.120.201.105 comment="gh: den01.dnscry.pt" } on-error={}
@@ -1613,8 +1596,8 @@
 :do { /ip firewall address-list add list=dns address=216.238.80.219 comment="gh: helios.plan9-dns.com" } on-error={}
 :do { /ip firewall address-list add list=dns address=216.245.140.20 comment="gh: man01.dnscry.pt" } on-error={}
 :do { /ip firewall address-list add list=dns address=216.250.97.148 comment="gh: hkg02.dnscry.pt" } on-error={}
-:do { /ip firewall address-list add list=dns address=217.0.43.66 comment="gh: dns.telekom.de" } on-error={}
-:do { /ip firewall address-list add list=dns address=217.0.43.146 comment="gh: dns.telekom.de" } on-error={}
+:do { /ip firewall address-list add list=dns address=217.0.43.50 comment="gh: dns.telekom.de" } on-error={}
+:do { /ip firewall address-list add list=dns address=217.0.43.114 comment="gh: dns.telekom.de" } on-error={}
 :do { /ip firewall address-list add list=dns address=217.69.4.29 comment="gh: nsec.arnor.org" } on-error={}
 :do { /ip firewall address-list add list=dns address=217.91.179.72 comment="gh: doh.kekew.info" } on-error={}
 :do { /ip firewall address-list add list=dns address=217.154.99.101 comment="gh: dns.mateo.ovh" } on-error={}
